@@ -1,0 +1,23 @@
+# Git
+.git/
+.gitignore
+
+# Build artifacts
+bin/
+worldanvil-mcp-server
+*.exe
+
+# Environment
+.env
+.env.local
+
+# Documentation
+*.md
+!README.md
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+*_test.go

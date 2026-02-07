@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "worldanvil": {
+      "type": "stdio",
+      "command": "/Users/philhenning/Documents/worldanvil-mcp-server/worldanvil-mcp-server",
+      "env": {
+        "WORLD_ANVIL_API_KEY": "${WORLD_ANVIL_API_KEY}",
+        "WORLD_ANVIL_WORLD_ID": "${WORLD_ANVIL_WORLD_ID}"
+      }
+    }
+  }
+}

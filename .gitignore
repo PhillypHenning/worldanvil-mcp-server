@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+build/
+dist/
+*.tsbuildinfo
+bin/
+worldanvil-mcp-server
+*.exe
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/*
+!.vscode/mcp.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Debug scripts (keep in development, not in repo)
+diagnose-api.js
+test-boromir.js
+test-url-params.js
+list-entries.js
+list-with-headers.js
+
+# TypeScript artifacts (legacy)
+node_modules/
+src/
+tsconfig.json
+package.json
+package-lock.json
+
+.env
